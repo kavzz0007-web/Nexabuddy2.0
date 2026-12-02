@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>NEXA</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><b>NEXA</b><small>Your Little Digital Companion</small><span id="st" class="dot" title="ESP32"></span></header>
+<div id="toast"></div>
+<main>
+<section id="home" class="pg on">
+ <div id="bubble">Hi!</div><img id="pet" src="sprites/idle.png" alt="NEXA bunny">
+ <p id="lv"></p><div class="bar"><i id="xpb"></i></div>
+ <h3>How are you feeling?</h3><div id="moods" class="row"></div>
+ <div class="row"><button id="petbtn">Pet me 💕</button><button id="clkbtn">Clock on OLED</button></div>
+ <h1 id="clk"></h1>
+</section>
+<section id="focus" class="pg"><h2>Focus</h2>
+ <div class="row" id="modes"><button data-m="f">Focus</button><button data-m="s">Short</button><button data-m="l">Long</button></div>
+ <h1 id="tm">25:00</h1>
+ <div class="row"><button id="go">Start</button><button id="rs">Reset</button></div>
+ <h3>Custom minutes</h3><div class="row"><input id="cf" type="number" min="1" max="120"><input id="cs" type="number" min="1" max="60"><input id="cl" type="number" min="1" max="90"><button id="cset">Save</button></div>
+ <p id="fstat"></p></section>
+<section id="notes" class="pg"><h2>Notes</h2>
+ <textarea id="nt" maxlength="300" placeholder="Write a note…"></textarea>
+ <button id="nadd">Save note</button><div id="nl"></div></section>
+<section id="weather" class="pg"><h2>Weather</h2>
+ <h1 id="wx">…</h1><button id="wbtn">Refresh &amp; show on OLED</button></section>
+<section id="alerts" class="pg"><h2>Alerts</h2>
+ <button id="perm">Enable browser notifications</button>
+ <div class="row"><input id="rt" maxlength="40" placeholder="Reminder"><input id="rw" type="datetime-local"><button id="radd">Add</button></div>
+ <h3>Reminders</h3><div id="rl"></div><h3>History</h3><div id="hl"></div></section>
+<section id="garden" class="pg"><h2>Garden</h2><img class="sm" src="sprites/garden.png"><div id="gd"></div></section>
+<section id="room" class="pg"><h2>Pet Room</h2>
+ <div id="rm"><span class="deco">🪟</span><span class="deco r">🪴</span><img src="sprites/bedroom.png"><span class="deco b">📚 desk</span></div>
+ <div class="row" id="walls"></div><button id="dn">Day / Night</button></section>
+<section id="rewards" class="pg"><h2>Rewards</h2>
+ <div id="box">🎁</div><button id="open">Open mystery box</button><p id="rtxt"></p><div id="ach"></div></section>
+<section id="memories" class="pg"><h2>Memories</h2><div id="mem"></div></section>
+<section id="settings" class="pg"><h2>Settings</h2>
+ <p>ESP32: <b id="sst">disconnected</b></p>
+ <div class="row"><button id="con">Connect ESP32</button><button id="dis">Disconnect</button></div>
+ <label><input type="checkbox" id="msgs" checked> Secret messages</label>
+ <button id="wipe">Reset all data</button>
+ <p class="s">Web Bluetooth needs Android Chrome + HTTPS. Browser notifications only cover this site, not other Android apps.</p></section>
+</main>
+<nav></nav>
+<script src="app.js"></script></body></html>
